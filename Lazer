@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hatsune Miku: Colorful Stage! | Fan Project</title>
+    <style>
+        :root {
+            --miku-teal: #33ffcc;
+            --miku-pink: #ff6699;
+            --dark-bg: #121212;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Фоновая анимация */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #0f2027, #203a43, #2c5364);
+            text-align: center;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--miku-teal);
+            text-shadow: 0 0 20px rgba(51, 255, 204, 0.6);
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            max-width: 600px;
+        }
+
+        /* Кнопка */
+        .btn-play {
+            margin-top: 30px;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            background: var(--miku-pink);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-play:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px var(--miku-pink);
+        }
+
+        /* Секция юнитов */
+        .units {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 50px;
+            background: white;
+            color: black;
+        }
+
+        .unit-card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.3s;
+            border-bottom: 5px solid var(--miku-teal);
+        }
+
+        .unit-card:hover {
+            transform: translateY(-10px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Project SEKAI</h1>
+        <p>Исследуй миры, созданные из твоих чувств. Пой вместе с Хацунэ Мику!</p>
+        <button class="btn-play" onclick="startGame()">ИГРАТЬ СЕЙЧАС</button>
+    </section>
+
+    <section class="units">
+        <div class="unit-card">
+            <h3>Leo/need</h3>
+            <p>Школьный рок-бэнд</p>
+        </div>
+        <div class="unit-card">
+            <h3>MORE MORE JUMP!</h3>
+            <p>Сияющие айдолы</p>
+        </div>
+        <div class="unit-card">
+            <h3>Vivid BAD SQUAD</h3>
+            <p>Уличные легенды</p>
+        </div>
+        <div class="unit-card" style="border-bottom-color: var(--miku-pink);">
+            <h3>25-ji, Nightcord de.</h3>
+            <p>Музыка в темноте</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Fan Website Project. Все права на персонажей принадлежат SEGA / Craft Egg / Crypton Future Media.
+    </footer>
+
+    <script>
+        function startGame() {
+            alert("Запуск симуляции Sekai... \n(В реальности здесь была бы ссылка на Google Play или App Store)");
+        }
+    </script>
+</body>
+</html>
